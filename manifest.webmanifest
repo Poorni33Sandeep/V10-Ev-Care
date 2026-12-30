@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "V10 EV Care Management",
+  "short_name": "V10 EV Care",
+  "description": "V10 EV Care Service Centre Management",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7ed",
+  "theme_color": "#101010",
+  "orientation": "any",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
